@@ -2,12 +2,12 @@ from setuptools import setup, find_packages
 
 setup(
     name='rgb-tranform',
-    version='0.0.1',
+    version='0.1.0',
     packages=find_packages(include=['rgb_transform', 'rgb_transform.*']),
     package_data={'rgb_transform': ['config.toml']},
     include_package_data=True,
     url='https://github.com/CeadeS/RGBTransform',
-    license='BSD-3-Clause License',
+    license='ISC License',
     author='Martin Hofmann',
     author_email='Martin.Hofmann@tu-ilmenau.de',
     description='Transforms multi channel tiffs made by Dunker et al. microscope to rgb.',
@@ -26,7 +26,7 @@ setup(
         'Intended Audience :: Developers',
         'Intended Audience :: Education',
         'Intended Audience :: Science/Research',
-        'License :: OSI Approved :: BSD License',
+        'License :: OSI Approved :: ISC License (ISCL)',
         'Operating System :: POSIX :: Linux',
         'Operating System :: Microsoft :: Windows :: Windows 10',
         'Programming Language :: Python :: 3',

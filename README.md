@@ -58,8 +58,8 @@ is above 4095 are scaled as 16-bit, otherwise as 12-bit data.
 ## Installation
 
 ```bash
-pip install "git+https://github.com/CeadeS/RGBTransform"          # core
-pip install "rgb-tranform[torch] @ git+https://github.com/CeadeS/RGBTransform"   # with PyTorch
+pip install "git+https://github.com/CeadeS/RGBTransform@v0.1.0"          # core
+pip install "rgb-tranform[torch] @ git+https://github.com/CeadeS/RGBTransform@v0.1.0"   # with PyTorch
 ```
 
 The distribution is named `rgb-tranform`; the import name is `rgb_transform`.
@@ -103,7 +103,7 @@ t = transforms.Compose([
   python tools/to_one_file.py <input_dir> -o <output_dir> [-r] [-n]
   ```
 - `rgb_transformer.py`: a small PyQt5 viewer that renders a folder of multi-channel
-  TIFFs as RGB. Install the GUI extras (`pip install "rgb-tranform[gui,torch] @ git+https://github.com/CeadeS/RGBTransform"`)
+  TIFFs as RGB. Install the GUI extras (`pip install "rgb-tranform[gui,torch] @ git+https://github.com/CeadeS/RGBTransform@v0.1.0"`)
   and run it from the `tools/` directory so it finds `config_gui.toml`:
   ```bash
   cd tools && python rgb_transformer.py
@@ -127,4 +127,4 @@ CIE 1931 2° standard observer.
 
 ## License
 
-BSD 3-Clause, see [LICENSE](LICENSE).
+ISC, see [LICENSE](LICENSE).
